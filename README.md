@@ -1,3 +1,26 @@
+# North Pole Station · 12 Dapr workflows
+
+[Reproduce the runs](RUN.md) · [Live-app evidence](apps.png) · [Offline checks](verify.py)
+
+Python · 15 recorded runs · Dapr OSS · AI-assisted development with Codex. Results below are local observations, not a leaderboard decision.
+
+| # | Implementation and event history | Runs |
+|---|---|---:|
+| 01 | [The Pneumatic Letter Tube](challenge-01/) | 1 |
+| 02 | [Assembly Bay Seven](challenge-02/) | 1 |
+| 03 | [The Nice List Terminal](challenge-03/) | 2 |
+| 04 | [Reindeer Telemetry Array](challenge-04/) | 1 |
+| 05 | [The District Relay](challenge-05/) | 1 |
+| 06 | [Vacuum Tube Failure](challenge-06/) | 1 |
+| 07 | [Sleigh Bay Rollback](challenge-07/) | 1 |
+| 08 | [Mission Control](challenge-08/) | 2 |
+| 09 | [Firmware Upgrade, Engines Running](challenge-09/) | 2 |
+| 10 | [Power Rationing on Deck Four](challenge-10/) | 1 |
+| 11 | [The Second Workshop](challenge-11/) | 1 |
+| 12 | [Christmas Eve Launch](challenge-12/) | 1 |
+
+---
+
 # Advent of Workflow
 
 ![The interior of North Pole Station: elves in silver jumpsuits working banks of 1950s mainframe consoles and green phosphor screens under a riveted glass dome, with the sleigh waiting on its launch cradle through the open hangar door](advent-of-workflow-hero.jpg)

@@ -1,0 +1,13 @@
+{
+  "instance": "ice-3b-b0c0de",
+  "workflow": "NiceList",
+  "created": "2026-12-26 01:52:37.933133",
+  "completed": "2026-12-26 01:53:02.990214",
+  "output": {
+    "score": 50,
+    "band": "grey",
+    "verdict": "nice",
+    "decidedBy": "timeout",
+    "giftBudget": 100
+  }
+}

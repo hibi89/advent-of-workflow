@@ -1,0 +1,34 @@
+{
+  "instance": "ice-11-b6c7bc",
+  "workflow": "Shipment",
+  "created": "2026-12-26 01:54:02.632464",
+  "completed": "2026-12-26 01:54:08.959559",
+  "output": {
+    "toys": [
+      {
+        "toy": "TRAIN",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "DOLL",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "KITE",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 2
+      }
+    ],
+    "paintAttempts": 4,
+    "carrier": "polar-express",
+    "quality": {
+      "passed": true,
+      "checkedBy": "southern-workshop"
+    }
+  }
+}

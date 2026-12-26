@@ -1,0 +1,21 @@
+{
+  "instance": "ice-7-526d33",
+  "workflow": "Booking",
+  "created": "2026-12-26 01:52:38.226252",
+  "completed": "2026-12-26 01:52:41.497485",
+  "output": {
+    "status": "compensated",
+    "failedStep": "assign_pilot",
+    "completed": [
+      "reserve_stock",
+      "reserve_wrapping_line",
+      "reserve_sleigh_bay"
+    ],
+    "compensations": [
+      "release_sleigh_bay",
+      "release_wrapping_line",
+      "release_stock"
+    ],
+    "compensationsRun": 3
+  }
+}

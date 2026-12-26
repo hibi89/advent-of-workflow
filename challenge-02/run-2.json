@@ -1,0 +1,15 @@
+{
+  "instance": "ice-2-a29ea9",
+  "workflow": "AssemblyBay",
+  "created": "2026-12-26 01:52:37.800321",
+  "completed": "2026-12-26 01:52:37.933645",
+  "output": {
+    "crateId": "CR-7",
+    "itemCount": 6,
+    "built": 5,
+    "defective": [
+      "YOYO"
+    ],
+    "totalWeightGrams": 5000
+  }
+}

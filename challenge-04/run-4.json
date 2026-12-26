@@ -1,0 +1,23 @@
+{
+  "instance": "ice-4-95489e",
+  "workflow": "Monitor",
+  "created": "2026-12-26 01:52:47.084861",
+  "completed": "2026-12-26 01:52:47.103609",
+  "output": {
+    "cyclesRun": 4,
+    "alerts": [
+      {
+        "cycle": 2,
+        "metric": "heartRate",
+        "value": 91
+      },
+      {
+        "cycle": 3,
+        "metric": "harnessTension",
+        "value": 455
+      }
+    ],
+    "alertCount": 2,
+    "status": "flight-ready"
+  }
+}

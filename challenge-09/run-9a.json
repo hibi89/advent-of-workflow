@@ -1,0 +1,20 @@
+{
+  "instance": "ice-9a-5e70ea",
+  "workflow": "RouteV1",
+  "created": "2026-12-26 01:52:38.292680",
+  "completed": "2026-12-26 01:54:02.634155",
+  "output": {
+    "version": "v1",
+    "regions": [
+      {
+        "region": "north",
+        "legs": 4
+      },
+      {
+        "region": "east",
+        "legs": 3
+      }
+    ],
+    "totalLegs": 7
+  }
+}
